@@ -1,6 +1,6 @@
 *🌍 Read this in [English](README_en.md)*
 
-# LocalProse 4.0
+# LocalProse
 > **Le studio d'écriture souverain pour romans et sagas. IA 100 % locale, zéro Cloud, zéro abonnement.**
 
 [![Version](https://img.shields.io/badge/Version-4.0.0-6b4fbb?style=for-the-badge)](https://github.com/alexpoulet/localprose-releases/releases/latest)
