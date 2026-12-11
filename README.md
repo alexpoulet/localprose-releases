@@ -39,7 +39,7 @@ Ne louez plus votre intelligence aux services Cloud. **LocalProse** est un studi
 
 ---
 
-## 🚀 Ce qu'apporte LocalProse 4.0
+## 🚀 Ce qu'apporte LocalProse v4
 
 - **📚 Architecture narrative sur 4 niveaux :** Structurez vos romans et sagas en **Tomes, Arcs narratifs, Chapitres et Scènes** par glisser-déposer, insérez des séparateurs de scènes personnalisables et suivez l'avancement sur 5 statuts reliés à des jauges par tome.
 - **🧠 Comité éditorial à 4 Personas IA & Studio de reformulation :** Soumettez un chapitre, un arc ou un tome entier au regard croisé de **Victor Trame** (structure), **Sigmund Plume** (psychologie), **Maestro Tempo** (rythme) et **Atlas Lore** (cohérence d'univers). Profitez d'un atelier de reformulation côte à côte avec l'option *« Imiter mon style »*, d'un Thésaurus contextuel et du **Mode Interview** pour dialoguer avec vos personnages.
